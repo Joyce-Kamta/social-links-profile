@@ -1,0 +1,66 @@
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(0, 0%, 8%);
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: "Inter" , sans-serif;
+    font-style: normal;
+    color: hsl(0, 0%, 100%);
+}
+.card{
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 15px;
+    text-align: center;
+    padding: 25px;
+    width: 300px;
+}
+.card-icon{
+    height: 80px;
+    width: 80px;
+    border-radius: 50px;
+    margin-bottom: 15px;
+}
+
+h2{
+    font-weight: 700;
+}
+h4{
+    color: hsl(75, 94%, 57%);
+    font-weight: 600;
+    margin: 10px 0;
+    font-size: small;
+}
+p{
+    font-weight: 400;
+    margin: 20px 0; 
+    font-size: smaller;
+}
+
+.btn a{
+    display: block;
+    background-color: hsl(0, 0%, 20%);
+    color:hsl(0, 0%, 100%) ;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    margin:15px 0 ;
+    font-weight: bold;
+    font-size: smaller;
+
+}
+
+a:hover{
+    color: hsl(75, 94%, 57%);
+    background-color: black;
+}
